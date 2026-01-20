@@ -1,0 +1,14 @@
+{
+  "moduleId": "webwaka-suite-mobile-shell",
+  "name": "Mobile Shell",
+  "version": "0.1.0",
+  "class": "suite",
+  "description": "Mobile application shell for WebWaka",
+  "capabilities": [],
+  "dependencies": [],
+  "metadata": {
+    "author": "ChangerPlanet",
+    "license": "Proprietary",
+    "repository": "https://github.com/changerplanet/webwaka-suite-mobile-shell"
+  }
+}
